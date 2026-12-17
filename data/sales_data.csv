@@ -1,0 +1,109 @@
+﻿Date,Invoice_ID,Product,Category,Quantity,Unit_Selling_Price_XOF,Unit_Cost_XOF,Region,Sales_Channel
+2026-01-24,INV-1001,Smartphone,Electronics,1,125000,95000,Sokodé,In-store
+2026-01-24,INV-1002,Office Chair,Furniture,3,65000,43000,Lomé,Online
+2026-01-02,INV-1003,Smartphone,Electronics,7,125000,95000,Lomé,In-store
+2026-01-17,INV-1004,Office Chair,Furniture,4,65000,43000,Lomé,Online
+2026-01-08,INV-1005,Office Chair,Furniture,7,65000,43000,Atakpamé,Online
+2026-01-25,INV-1006,Desk,Furniture,1,110000,78000,Kara,Online
+2026-01-09,INV-1007,Pen Box,Office Supplies,6,5000,2600,Kara,In-store
+2026-01-03,INV-1008,Notebook Pack,Office Supplies,2,7500,4200,Atakpamé,In-store
+2026-01-20,INV-1009,Notebook Pack,Office Supplies,6,7500,4200,Sokodé,In-store
+2026-01-13,INV-1010,USB Drive,Accessories,2,8500,5000,Lomé,Online
+2026-01-19,INV-1011,Desk,Furniture,6,110000,78000,Kara,Online
+2026-01-22,INV-1012,Smartphone,Electronics,1,125000,95000,Kara,WhatsApp
+2026-01-04,INV-1013,Smartphone,Electronics,4,125000,95000,Atakpamé,WhatsApp
+2026-01-06,INV-1014,USB Drive,Accessories,6,8500,5000,Sokodé,WhatsApp
+2026-01-23,INV-1015,Office Chair,Furniture,5,65000,43000,Lomé,Online
+2026-01-06,INV-1016,Printer,Electronics,4,95000,70000,Atakpamé,WhatsApp
+2026-01-22,INV-1017,Desk,Furniture,4,110000,78000,Sokodé,In-store
+2026-01-26,INV-1018,Office Chair,Furniture,1,65000,43000,Sokodé,WhatsApp
+2026-02-07,INV-1019,Desk,Furniture,2,110000,78000,Sokodé,In-store
+2026-02-21,INV-1020,USB Drive,Accessories,7,8500,5000,Atakpamé,In-store
+2026-02-08,INV-1021,Desk,Furniture,3,110000,78000,Sokodé,Online
+2026-02-12,INV-1022,Pen Box,Office Supplies,7,5000,2600,Kara,In-store
+2026-02-25,INV-1023,USB Drive,Accessories,2,8500,5000,Lomé,In-store
+2026-02-26,INV-1024,Printer,Electronics,3,95000,70000,Atakpamé,Online
+2026-02-13,INV-1025,Smartphone,Electronics,7,125000,95000,Atakpamé,Online
+2026-02-22,INV-1026,Desk,Furniture,1,110000,78000,Lomé,Online
+2026-02-04,INV-1027,Desk,Furniture,6,110000,78000,Sokodé,WhatsApp
+2026-02-01,INV-1028,Printer,Electronics,8,95000,70000,Sokodé,Online
+2026-02-21,INV-1029,Printer,Electronics,2,95000,70000,Sokodé,Online
+2026-02-12,INV-1030,Office Chair,Furniture,3,65000,43000,Kara,Online
+2026-02-16,INV-1031,Laptop,Electronics,6,280000,220000,Lomé,In-store
+2026-02-08,INV-1032,Notebook Pack,Office Supplies,5,7500,4200,Lomé,In-store
+2026-02-24,INV-1033,Smartphone,Electronics,2,125000,95000,Atakpamé,In-store
+2026-02-22,INV-1034,Printer,Electronics,3,95000,70000,Atakpamé,Online
+2026-02-17,INV-1035,Printer,Electronics,5,95000,70000,Atakpamé,In-store
+2026-02-13,INV-1036,Office Chair,Furniture,5,65000,43000,Sokodé,WhatsApp
+2026-03-08,INV-1037,USB Drive,Accessories,2,8500,5000,Kara,In-store
+2026-03-19,INV-1038,Notebook Pack,Office Supplies,1,7500,4200,Kara,Online
+2026-03-03,INV-1039,Office Chair,Furniture,1,65000,43000,Lomé,In-store
+2026-03-11,INV-1040,Smartphone,Electronics,1,125000,95000,Lomé,Online
+2026-03-22,INV-1041,Office Chair,Furniture,5,65000,43000,Atakpamé,In-store
+2026-03-08,INV-1042,Printer,Electronics,8,95000,70000,Atakpamé,WhatsApp
+2026-03-04,INV-1043,Office Chair,Furniture,2,65000,43000,Atakpamé,WhatsApp
+2026-03-15,INV-1044,Pen Box,Office Supplies,7,5000,2600,Lomé,Online
+2026-03-13,INV-1045,Smartphone,Electronics,1,125000,95000,Sokodé,In-store
+2026-03-07,INV-1046,Office Chair,Furniture,4,65000,43000,Atakpamé,In-store
+2026-03-09,INV-1047,Pen Box,Office Supplies,3,5000,2600,Atakpamé,In-store
+2026-03-26,INV-1048,Smartphone,Electronics,8,125000,95000,Lomé,In-store
+2026-03-25,INV-1049,Laptop,Electronics,2,280000,220000,Kara,In-store
+2026-03-16,INV-1050,Pen Box,Office Supplies,8,5000,2600,Kara,WhatsApp
+2026-03-13,INV-1051,Laptop,Electronics,3,280000,220000,Lomé,WhatsApp
+2026-03-10,INV-1052,Desk,Furniture,8,110000,78000,Atakpamé,Online
+2026-03-07,INV-1053,USB Drive,Accessories,3,8500,5000,Sokodé,In-store
+2026-03-24,INV-1054,Laptop,Electronics,1,280000,220000,Sokodé,In-store
+2026-04-17,INV-1055,Laptop,Electronics,8,280000,220000,Kara,In-store
+2026-04-03,INV-1056,Smartphone,Electronics,3,125000,95000,Lomé,Online
+2026-04-04,INV-1057,Office Chair,Furniture,7,65000,43000,Kara,Online
+2026-04-14,INV-1058,Laptop,Electronics,2,280000,220000,Sokodé,WhatsApp
+2026-04-08,INV-1059,Office Chair,Furniture,6,65000,43000,Sokodé,WhatsApp
+2026-04-15,INV-1060,Printer,Electronics,5,95000,70000,Sokodé,In-store
+2026-04-20,INV-1061,Laptop,Electronics,8,280000,220000,Lomé,In-store
+2026-04-05,INV-1062,Office Chair,Furniture,5,65000,43000,Sokodé,In-store
+2026-04-10,INV-1063,Office Chair,Furniture,6,65000,43000,Kara,WhatsApp
+2026-04-22,INV-1064,Desk,Furniture,1,110000,78000,Sokodé,Online
+2026-04-09,INV-1065,Smartphone,Electronics,3,125000,95000,Lomé,In-store
+2026-04-10,INV-1066,Printer,Electronics,5,95000,70000,Kara,Online
+2026-04-22,INV-1067,Notebook Pack,Office Supplies,4,7500,4200,Sokodé,Online
+2026-04-02,INV-1068,USB Drive,Accessories,5,8500,5000,Lomé,Online
+2026-04-02,INV-1069,Pen Box,Office Supplies,5,5000,2600,Lomé,WhatsApp
+2026-04-06,INV-1070,Printer,Electronics,5,95000,70000,Atakpamé,Online
+2026-04-04,INV-1071,Pen Box,Office Supplies,1,5000,2600,Lomé,Online
+2026-04-27,INV-1072,Printer,Electronics,1,95000,70000,Sokodé,Online
+2026-05-05,INV-1073,Printer,Electronics,7,95000,70000,Lomé,WhatsApp
+2026-05-12,INV-1074,Notebook Pack,Office Supplies,1,7500,4200,Kara,Online
+2026-05-12,INV-1075,Office Chair,Furniture,2,65000,43000,Atakpamé,Online
+2026-05-06,INV-1076,Printer,Electronics,4,95000,70000,Kara,WhatsApp
+2026-05-24,INV-1077,Laptop,Electronics,3,280000,220000,Sokodé,WhatsApp
+2026-05-06,INV-1078,Office Chair,Furniture,5,65000,43000,Lomé,WhatsApp
+2026-05-08,INV-1079,Laptop,Electronics,8,280000,220000,Kara,WhatsApp
+2026-05-27,INV-1080,Notebook Pack,Office Supplies,5,7500,4200,Kara,In-store
+2026-05-13,INV-1081,Laptop,Electronics,4,280000,220000,Sokodé,WhatsApp
+2026-05-12,INV-1082,Smartphone,Electronics,5,125000,95000,Atakpamé,Online
+2026-05-04,INV-1083,Notebook Pack,Office Supplies,1,7500,4200,Sokodé,In-store
+2026-05-04,INV-1084,Desk,Furniture,1,110000,78000,Atakpamé,WhatsApp
+2026-05-20,INV-1085,Notebook Pack,Office Supplies,7,7500,4200,Lomé,WhatsApp
+2026-05-02,INV-1086,Office Chair,Furniture,5,65000,43000,Atakpamé,In-store
+2026-05-14,INV-1087,Office Chair,Furniture,6,65000,43000,Lomé,Online
+2026-05-22,INV-1088,Notebook Pack,Office Supplies,6,7500,4200,Lomé,Online
+2026-05-22,INV-1089,Desk,Furniture,5,110000,78000,Atakpamé,WhatsApp
+2026-05-18,INV-1090,Pen Box,Office Supplies,5,5000,2600,Kara,In-store
+2026-06-22,INV-1091,Pen Box,Office Supplies,7,5000,2600,Kara,Online
+2026-06-18,INV-1092,Desk,Furniture,7,110000,78000,Lomé,WhatsApp
+2026-06-14,INV-1093,Desk,Furniture,4,110000,78000,Sokodé,WhatsApp
+2026-06-22,INV-1094,USB Drive,Accessories,8,8500,5000,Kara,Online
+2026-06-22,INV-1095,USB Drive,Accessories,3,8500,5000,Lomé,WhatsApp
+2026-06-27,INV-1096,Notebook Pack,Office Supplies,2,7500,4200,Kara,Online
+2026-06-26,INV-1097,Desk,Furniture,4,110000,78000,Kara,In-store
+2026-06-08,INV-1098,Laptop,Electronics,1,280000,220000,Atakpamé,Online
+2026-06-14,INV-1099,Smartphone,Electronics,8,125000,95000,Kara,Online
+2026-06-13,INV-1100,Pen Box,Office Supplies,8,5000,2600,Kara,In-store
+2026-06-25,INV-1101,Laptop,Electronics,2,280000,220000,Atakpamé,In-store
+2026-06-02,INV-1102,Printer,Electronics,8,95000,70000,Kara,In-store
+2026-06-26,INV-1103,USB Drive,Accessories,3,8500,5000,Atakpamé,Online
+2026-06-20,INV-1104,Notebook Pack,Office Supplies,8,7500,4200,Atakpamé,Online
+2026-06-24,INV-1105,USB Drive,Accessories,3,8500,5000,Atakpamé,WhatsApp
+2026-06-27,INV-1106,Desk,Furniture,4,110000,78000,Sokodé,Online
+2026-06-09,INV-1107,USB Drive,Accessories,4,8500,5000,Atakpamé,In-store
+2026-06-09,INV-1108,Desk,Furniture,4,110000,78000,Sokodé,WhatsApp
