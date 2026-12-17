@@ -1,53 +1,57 @@
 # Financial Analysis Dashboard
 
-## Project Overview
+A Python project that analyzes sales data to calculate revenue, cost of goods sold and gross margin.
 
-This project focuses on analyzing business financial data using Microsoft Excel and Power BI.
+## Objective
 
-The objective is to transform raw sales data into meaningful insights that help businesses monitor their financial performance and make better decisions.
+Turn raw sales records into key financial indicators, using Python and pandas.
 
-## Objectives
+## Project structure
 
-- Analyze sales revenue.
-- Monitor business expenses.
-- Calculate profit and profit margins.
-- Track monthly financial performance.
-- Create interactive financial dashboards.
-- Support data-driven decision-making.
+```
+financial-analysis-dashboard/
+├── data/
+│   ├── README.md
+│   └── sales_data.csv
+├── analyst.py
+└── README.md
+```
 
-## Tools & Technologies
+## Data
 
-- Microsoft Excel
-- Power BI
-- Power Query
-- Data Visualization
+`data/sales_data.csv` contains sample sales records (illustrative data):
 
-## Key Performance Indicators (KPIs)
+| Column | Description |
+|---|---|
+| Date | Date of the sale |
+| Product | Product sold |
+| Quantity | Units sold |
+| Unit_Price | Selling price per unit |
+| Unit_Cost | Cost per unit |
 
-- Total Revenue
-- Total Expenses
-- Net Profit
-- Profit Margin
-- Monthly Sales Growth
-- Best-Selling Products
+## Calculations
 
-## Project Structure
+- **Revenue** = Quantity × Unit_Price
+- **Cost of goods sold** = Quantity × Unit_Cost
+- **Gross margin** = Revenue − Cost of goods sold
 
-- `data/` – Sample business data.
-- `dashboard/` – Dashboard screenshots.
-- `analysis/` – Financial analysis files.
-- `documentation/` – Project methodology.
+## Results on the sample data
 
-## About Me
+| Indicator | Amount |
+|---|---|
+| Total revenue | 1,698,500 |
+| Total cost of goods sold | 1,395,500 |
+| Gross margin | 303,000 |
 
-I am an Accounting, Control and Audit student at the University of Lomé, Togo.
+## How to run
 
-I am passionate about accounting, financial analysis, data analytics and technology.
+1. Install Python and pandas: `pip install pandas`
+2. Run the script: `python analyst.py`
 
-My goal is to develop practical digital solutions that improve financial management and business performance.
+## Tools
+
+Python, pandas, VS Code, GitHub
 
 ## Author
 
-**Bocco Komi Simoni** 🇹🇬
-
-*"Turning financial data into meaningful insights."*
+BOCCO-analyste228, Accounting, Finance and Data Analytics student.
